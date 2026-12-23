@@ -3,8 +3,8 @@
   "scheme": "MEGE-NAMEPLATE-2 (custom; not C2PA)",
   "author": "MEGE / 月日重工",
   "canonical": "https://megezero.github.io/OWN/",
-  "createdAt": "2026-12-23T04:34:07.093Z",
-  "buildIdentity": "d556868c5c0e0ee586f99df3d43730fbae6498cee771fb78be50d3062ddabaed",
+  "createdAt": "2026-12-23T05:45:41.829Z",
+  "buildIdentity": "b8421c75d99e5ce098744c1a220e350a56c2a065ad91b4d7735f1669730089e7",
   "files": [
     {
       "path": "_astro/Layout.astro_astro_type_script_index_2_lang.CLLgSx_V.js",
@@ -32,10 +32,10 @@
       "sha256": "2eabc740856253e9f0ab6c2877fcbf5cac0a38fae67be49bbd216cffa2299c04"
     },
     {
-      "path": "_astro/world.astro_astro_type_script_index_0_lang.CMvjKxga.js",
-      "id": "MEGE-32491B46F589",
-      "sha256": "fa7e25df985741f8b342f3c47099283e122ce834a8e0c52ab24f04677c7d9a00",
-      "sourceSHA256": "32491b46f589408a8931126b692b2ba8d223194d5c3fc0a49979502de69fbae6",
+      "path": "_astro/world.astro_astro_type_script_index_0_lang.BOAPrX0a.js",
+      "id": "MEGE-A0CCFBD62A6D",
+      "sha256": "1b41db9fd25ab08b6edd46eb907bcb6dd8addfaada37a6a23c0ec39e66fe9242",
+      "sourceSHA256": "a0ccfbd62a6dd5a08d7d6780374cdda5efae9218699c69563af72fd32b3bdf7f",
       "embeddedChromaMark": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "path": "asset-worker.js",
-      "sha256": "91332b9c4c5d7dee3099dc1d3e4f9ddf9fd906bc2af1e2ae5843b218ce572ee7"
+      "sha256": "29eadb78d9836fde2a4b19838f140575b6b5c766fc976fa488944e41ed16412d"
     },
     {
       "path": "assets/egyptian-detail-01.webp",
@@ -493,9 +493,9 @@
     },
     {
       "path": "en/world/index.html",
-      "id": "MEGE-4FAC87BAF89A",
-      "sha256": "35b355ffe82a026f66de43aadc06602d99c2461a08381613f1b33cb897e0abe0",
-      "sourceSHA256": "4fac87baf89a26472fec7980fab0c5b61611e7e4776b5bd1b9313250ba4d7bd7",
+      "id": "MEGE-899D2B83BFF0",
+      "sha256": "ef6a7119e9d3a16c3fc7b5e7f327578825808a6ceb4828acc6ba70380ebfff1d",
+      "sourceSHA256": "899d2b83bff05cb6c2c684af38d1290794084847673c2b147fdbe0451bda40e8",
       "embeddedChromaMark": false
     },
     {
@@ -598,9 +598,9 @@
     },
     {
       "path": "ja/world/index.html",
-      "id": "MEGE-98472538C0E7",
-      "sha256": "25d17b5f78218247756e9ab33e2bbd3fe0d814d33d3355132192771a97facd6b",
-      "sourceSHA256": "98472538c0e788a98e77a0485d55c9a6f8aac8476b807755d04049260fbaa07d",
+      "id": "MEGE-9AA86A5199A2",
+      "sha256": "e0329e59f86605652220ebc740109d2604b0bae0d1751f71c0c9b57b876d6b89",
+      "sourceSHA256": "9aa86a5199a21272b1d4f9282beed7ac8011a63858d28655eaa3d1b3067c38fa",
       "embeddedChromaMark": false
     },
     {
@@ -700,9 +700,9 @@
     },
     {
       "path": "stage/stage.pck",
-      "id": "MEGE-0DFD53807C3B",
-      "sha256": "0dfd53807c3b745830213954b2b74f83910e2e4f42a02a1bdf93a013ec00ba19",
-      "sourceSHA256": "0dfd53807c3b745830213954b2b74f83910e2e4f42a02a1bdf93a013ec00ba19",
+      "id": "MEGE-EDCFBB85F7C3",
+      "sha256": "edcfbb85f7c36413e352870228eff9302a42205f001b4da917c557a762a77298",
+      "sourceSHA256": "edcfbb85f7c36413e352870228eff9302a42205f001b4da917c557a762a77298",
       "embeddedChromaMark": false
     },
     {
@@ -742,9 +742,9 @@
     },
     {
       "path": "world/index.html",
-      "id": "MEGE-2C3D016F395F",
-      "sha256": "205994a8dd555f0d75a43d63c6284cc75e60e5503f3673bde64ce3d4632449df",
-      "sourceSHA256": "2c3d016f395fa1cb254b57d66bd60da7532c3b8bffd286e8fda1fa8d30dfa2d4",
+      "id": "MEGE-26734D91581B",
+      "sha256": "bddc25331239de31fffdc67ebed3f2ff35616a3944b2982782db3afce63863bb",
+      "sourceSHA256": "26734d91581bf541862bdf3873765de8764276c57d3c00b575c3f65e65ece93c",
       "embeddedChromaMark": false
     }
   ]
